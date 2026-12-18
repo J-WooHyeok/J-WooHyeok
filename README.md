@@ -1,7 +1,6 @@
 <div align="center">
   
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:EEC1C6,25:FBC9B0,50:C5E1C8,75:C1C6EE,100:C5A6CF&height=100&section=header&text=WooHyeok's%20World&fontColor=6D798C&fontSize=40)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&duration=2000&pause=2000&color=8AB4E8&random=false&width=470&height=70&lines=%F0%9F%8C%9FWelcome+to+my+GitHub+profile%F0%9F%8C%9F)](https://git.io/typing-svg)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:EEC1C6,25:FBC9B0,50:C5E1C8,75:C1C6EE,100:C5A6CF&height=100&section=header)
 
 ![woollaf](https://github.com/J-WooHyeok/J-WooHyeok/assets/114277865/c2ec4b27-c722-49f7-9c43-9ab964373a29)
 
@@ -17,7 +16,7 @@
 
 * 이름 <br/> __장우혁 Jang Woo Hyeok__ <br/>
 * 생년월일 <br/> __2001.02.15__ <br/>
-* 소속 <br/> __(주)코어시큐리티 사이버 교육훈련팀__ <br/>
+* 소속 <br/> __(주)코어시큐리티 사이버 교육훈련팀__ 연구원<br/>
 * E-Mail <br/> dhkdwk1519@gmail.com <br/>
 
 > " __달을 향해 쏘아라. 빗맞아도 별이 될테니.__ " <br/>
@@ -42,15 +41,83 @@
 <img src="https://img.shields.io/badge/BurpSuite-4479A1?style=flat-square&logo=burpsuite&logoColor=white"/>
 </div>
 
+
 <div align="center">
   
-##  :mortar_board: Activities
+## :office: Professional Career
 </div>
+
 <details>
-  <summary><b>2020 ~ 2025</b></summary>
+  <summary><b>2026</b></summary>
+
+* ICT 인턴십 [(주)코어시큐리티 사이버 교육훈련팀] (03/01 ~ 06/30)
+* __(주)코어시큐리티 사이버 교육훈련팀 연구원 입사__ (07/01 ~ ) <br/>
+* 사이버 보안 교육과정 영상제작 및 강의 <br/>
+* 사이버 보안 경진대회(CTF) 문제 출제 및 운영 <br/>
+</details>
+
+<details>
+  <summary><b>2027</b></summary>
   
-  #### *2020* <br/>
-* 제 2대 빅데이터 학생회 'Day' 기획부원 및 과대표<br/>
+* ____ <br/>
+</details>
+
+<br/>
+
+<div align="center">
+  
+## :microphone: Lectures
+</div>
+
+<details>
+  <summary><b>📚 강의 이력</b></summary>
+  
+**▪ 사이버 보안 교육** <br/>
+* 네트워크 인프라와 보안 <br/>
+* 보안 자동화 및 스크립팅 <br/>
+* 보안솔루션 <br/>
+
+**▪ 실시간 공격/방어 훈련** <br/>
+* 보안솔루션을 활용한 실시간 방어훈련 <br/>
+* 침해 및 공격 시뮬레이션 솔루션 (BAS) <br/>
+* 바이오헬스 사이버보안 실시간 공격/대응 훈련 <br/>
+</details>
+
+<br/>
+
+<div align="center">
+  
+## :lock: Security Training
+</div>
+
+#### *[KISA 실전형 사이버 훈련장 (Security Gym)](https://academy.kisa.or.kr/)* 수료 현황 <br/>
+
+<details>
+  <summary>침해사고 대응훈련</summary>
+  
+* YARA기반 정규 표현식 활용 <br/>
+* 리버스코드 엔지니어링 <br/>
+* 실시간 공격 훈련 <br/>
+</details>
+
+<details>
+  <summary>정보보호제품군 실습훈련</summary>
+  
+* 방화벽과 웹애플리케이션 방화벽 <br/>
+</details>
+
+<br/>
+
+<div align="center">
+  
+##  :mortar_board: Student Activities
+</div>
+
+<details>
+  <summary><b>2020 ~ 2026</b></summary>
+  
+#### *2020* <br/>
+* 제 2대 빅데이터 학생회 'Day' 기획부원 및 과대표 <br/>
 * 신입생 몰입형 SW코딩캠프 참여 <br/>
 * 빅데이터 학술동아리 '노네임' 부원 <br/>
 * 빅데이터 농구동아리 '펜타곤' 부원 <br/>
@@ -74,23 +141,18 @@
 * SOFTWARE CODING TEST 2위👑 <br/>
 
 #### *2025* <br/>
-* 화이트햇 스쿨 3기(03/09~)
+* 화이트햇 스쿨 3기(03/09~) <br/>
+* IoT 스마트 도어벨 취약점 분석 프로젝트 (PoC 도출 및 윤리적 제보) <br/>
 
 #### *2026* <br/>
-* ICT인턴십 인턴 <(주)코어시큐리티>(03/01~06/30)
-<br/>
-</details>
+* ICT인턴십 인턴 <(주)코어시큐리티>(03/01~06/30) <br/>
 
 <br/>
 
-<div align="center">
-  
-## :computer: Major Course
-</div>
+---
 
-<details>
-  <summary><b>2020 ~ 2025</b></summary>
-  
+### :computer: 전공 이수 과목 (Major Course)
+
 #### *2020년도 1학기* <br/>
 * 컴퓨팅사고와 문제해결 <br/>
 * 이산구조론 <br/>
@@ -124,7 +186,7 @@
 * 웹 프로그래밍 <br/>
 * 데이터 마이닝 <br/>
 * 멀티미디어 개론 <br/>
-* 파이썬 과학 프로그밍 기초 <br/>
+* 파이썬 과학 프로그래밍 기초 <br/>
 
 #### *2024년도 2학기* <br/>
 * 네트워크보안 <br/>
@@ -135,42 +197,16 @@
 * 디지털리터러시1 <br/>
 
 #### *2025년도 1학기* <br/>
-* 화이트햇 스쿨 3기
+* 화이트햇 스쿨 3기 <br/>
 
 #### *2025년도 2학기* <br/>
 * 시스템프로그래밍 <br/>
 * 임베디드시스템 <br/>
 * 소프트웨어 캡스톤 디자인 <br/>
 * 오픈소스 하드웨어 응용 <br/>
-
-</details>
-
-<div align="center">
-  
-## :lock: Security Training
-</div>
-
-#### *[KISA 실전형 사이버 훈련장 (Security Gym)](https://academy.kisa.or.kr/)* <br/>
-
-<details>
-  <summary>침해사고 대응훈련</summary>
-  
-* YARA기반 정규 표현식 활용 <br/>
-* 리버스코드 엔지니어링 <br/>
-* 실시간 공격 훈련 <br/>
-</details>
-
-<details>
-  <summary>정보보호제품군 실습훈련</summary>
-  
-* 방화벽과 웹애플리케이션 방화벽 <br/>
 </details>
 
 
 
-<!--   버그헌팅 실습훈련은 수업 듣고 작성하기
-<details>
-  <summary><b>버그헌팅 실습훈련</b></summary>
-  
-</details>
- -->
+
+
